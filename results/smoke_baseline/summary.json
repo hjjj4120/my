@@ -1,0 +1,13 @@
+{
+  "Af": 0.96,
+  "Empc": -0.058,
+  "config_name": "run_20260119_234205",
+  "mean_solve_time_ms": 55.085,
+  "p95_solve_time_ms": 80.627,
+  "path_id": 0,
+  "scenario_id": 0,
+  "seed": 0,
+  "solve_fail_rate": 0.0,
+  "split": "eval",
+  "tracking_rmse": 0.03736045023365951
+}

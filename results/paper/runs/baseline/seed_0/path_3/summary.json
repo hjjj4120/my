@@ -1,0 +1,13 @@
+{
+  "Empc": -2.638,
+  "action_freq": 0.2,
+  "mean_solve_time_ms": 39.402,
+  "method": "baseline",
+  "p95_solve_time_ms": 39.402,
+  "path_id": 3,
+  "scenario_id": 0,
+  "seed": 0,
+  "solve_fail_rate": 0.0,
+  "split": "eval",
+  "tracking_rmse": 1.1388631369786735
+}

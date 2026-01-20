@@ -1,0 +1,16 @@
+{
+  "Empc": -0.055,
+  "action_freq": 1.2,
+  "freq_eco": 0.4,
+  "freq_hold": 0.2,
+  "freq_pro": 0.4,
+  "mean_solve_time_ms": 236.793,
+  "method": "sph",
+  "p95_solve_time_ms": 426.953,
+  "path_id": 0,
+  "scenario_id": 0,
+  "seed": 0,
+  "solve_fail_rate": 0.0,
+  "split": "eval",
+  "tracking_rmse": 0.15141777690268193
+}

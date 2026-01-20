@@ -1,0 +1,4 @@
+Model,Epochs,max_step,Training Return,Evaluation Return,Evaluation Jmpc,Mean Error,Min_from_15t,Max_from_15t,action_freq,mean_solve_time_ms,p95_solve_time_ms,solve_fail_rate,path_id,split,scenario_id
+PPO,1,102,-11.010,-2.625,-2.184,0.074,-0.013,0.010,0.693,56.795,95.723,0.000,3,eval,0
+PPO,1,26,-10.230,-0.169,-0.068,0.074,-0.006,0.012,0.640,48.372,68.584,0.000,3,eval,0
+PPO,1,6,-7.589,-0.797,-0.784,0.671,-1.090,0.843,0.400,49.973,59.282,0.000,3,eval,0
